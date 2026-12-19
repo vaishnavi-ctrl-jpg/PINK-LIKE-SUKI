@@ -310,7 +310,7 @@ function city(){
  const stores=['NEON ♥ CLUB','TOKYO  東京','HYPER MART','桜  MOTORS','BASS  148','GAME CENTER','ナイト  /  24H','SOUND WAVE'].map((s,i)=>sign(s,i%2?'#ff2391':'#3256ff'))
  const surfaces=[0,1,2,3].map(facade),edge=basic(0x372439),rail=basic(0x201629),stripe=basic(0xe6bfd7),yellow=basic(0xffc548),street=basic(0x150f21)
  const wash=[0xff117d,0x543aff,0xff3162,0x983eff].map(color=>mapped(haze,{color,opacity:.69,...add}))
- const adv=sign('PINK SHIFT    ///    FINISH','#ff1d7d'),rave=sign('✦  RAVE TUNNEL  ✦','#7d33ff')
+ const adv=sign('PINK DRIFT    ///    FINISH','#ff1d7d'),rave=sign('✦  RAVE TUNNEL  ✦','#7d33ff')
  const arrows=[-1,1].map(s=>mapped(texture(256,128,c=>{
   c.fillStyle='#1f0c21';c.fillRect(0,0,256,128);c.fillStyle='#ffe273'
   if(s<0){c.translate(256,0);c.scale(-1,1)}

@@ -1,4 +1,4 @@
-# Pink Shift
+# Pink Drift
 
 ![Status · Playable](https://img.shields.io/badge/Status-Playable-ff69b4) ![Engine · Three.js](https://img.shields.io/badge/Engine-Three.js-8a2be2) ![Graphics · WebGL](https://img.shields.io/badge/Graphics-WebGL-00bfff) ![Genre · Arcade Racing](https://img.shields.io/badge/Genre-Arcade_Racing-ff1493) ![Platform · Browser](https://img.shields.io/badge/Platform-Browser-9370db) ![Language · JavaScript](https://img.shields.io/badge/Language-JavaScript-f7df1e) [![Three.js license · MIT](https://img.shields.io/badge/Three.js_License-MIT-ff69b4)](three.txt) [![Orbitron license · SIL OFL 1.1](https://img.shields.io/badge/Orbitron_License-SIL_OFL_1.1-9370db)](orbitron.txt)
 
@@ -6,11 +6,11 @@
 
 An arcade racing game for the browser. Drift through the neon streets of a fictional Tokyo, take the Bay Bridge, and bring it home under the cherry blossoms.
 
-[![Play Pink Shift · Drifting through the Rave Tunnel](docs/gameplay.png)](https://vaishnavi-ctrl-jpg.github.io/PINK-LIKE-SUKI/)
+[![Play Pink Drift · Drifting through the Rave Tunnel](docs/gameplay.png)](https://vaishnavi-ctrl-jpg.github.io/PINK-LIKE-SUKI/)
 
 ## Get on the grid
 
-**[Play Pink Shift in your browser](https://vaishnavi-ctrl-jpg.github.io/PINK-LIKE-SUKI/)** on a phone or computer with WebGL enabled. Use the arrows above **Start** to choose a mode. No installation required.
+**[Play Pink Drift in your browser](https://vaishnavi-ctrl-jpg.github.io/PINK-LIKE-SUKI/)** on a phone or computer with WebGL enabled. Use the arrows above **Start** to choose a mode. No installation required.
 
 **[Download for offline play](https://github.com/vaishnavi-ctrl-jpg/PINK-LIKE-SUKI/archive/refs/heads/gh-pages.zip)** if you want a local copy. Open your **Downloads** folder, extract the ZIP, then open `index.html` in your browser.
 
@@ -32,7 +32,7 @@ In the garage, drag to orbit the car and pick your paint, rims, decals, underglo
 
 ## Under the hood
 
-Pink Shift uses Three.js for the city and roadster, a custom shader for wet reflections, and Web Audio for a 148 BPM soundtrack, engine and tire sounds. Disable **Wet reflections** in Controls if your device struggles to keep up.
+Pink Drift uses Three.js for the city and roadster, a custom shader for wet reflections, and Web Audio for a 148 BPM soundtrack, engine and tire sounds. Disable **Wet reflections** in Controls if your device struggles to keep up.
 
 | File | What to edit |
 | --- | --- |
@@ -43,7 +43,7 @@ Pink Shift uses Three.js for the city and roadster, a custom shader for wet refl
 | `play.js` | Steering, drift scoring, rivals, cameras and race rules |
 | `index.html` and `ui.css` | Menus, controls and race display |
 
-Run `python3 build.py` from the project root after editing. It uses the Python standard library to regenerate `game.js` and the standalone `PinkShift.html`. Make changes in the source files above so the next build keeps them.
+Run `python3 build.py` from the project root after editing. It uses the Python standard library to regenerate `game.js` and the standalone `PinkDrift.html`. Make changes in the source files above so the next build keeps them.
 
 ## Credits
 
