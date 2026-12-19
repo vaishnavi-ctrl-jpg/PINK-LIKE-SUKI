@@ -2,7 +2,13 @@
 
 An arcade racing game for the browser. Drift through the neon streets of a fictional Tokyo, take the Bay Bridge, and bring it home under the cherry blossoms.
 
+![Drifting through the Rave Tunnel in Pink Shift](docs/gameplay.png)
+
 ## Get on the grid
+
+[Download the game as a single HTML file](https://github.com/vaishnavi-ctrl-jpg/PINK-LIKE-SUKI/raw/refs/heads/main/PinkShift.html) and open it in a WebGL-enabled browser. All art, music and code are included. You can play offline.
+
+To work with the source, [download the ZIP](https://github.com/vaishnavi-ctrl-jpg/PINK-LIKE-SUKI/archive/refs/heads/main.zip), extract it and open `index.html`. Use the arrows above Start to choose your mode.
 
 | Mode | Goal |
 | --- | --- |
@@ -17,3 +23,23 @@ Use **WASD** or the **arrow keys** to drive, **Space** to drift, and **Shift** f
 Steer into a corner and hold drift. Enter the next slide within 1.2 seconds to build the multiplier. Release and let the chain bank before a collision wipes it out. Cyan pads and drifts refill nitro.
 
 In the garage, drag to orbit the car and pick your paint, rims, decals, underglow and wing. The game saves settings and personal records in the browser when storage is available.
+
+## Under the hood
+
+Pink Shift uses Three.js for the city and roadster, a custom shader for wet reflections, and Web Audio for a 148 BPM soundtrack, engine and tire sounds. Disable **Wet reflections** in Controls if your device struggles to keep up.
+
+| File | What to edit |
+| --- | --- |
+| `base.js` | Circuit layout, geometry helpers and settings |
+| `car.js` | Roadster geometry, paint, wheels and decals |
+| `city.js` | Buildings, bridges, lighting, wet roads and boost pads |
+| `music.js` | Synthesizers, drum patterns and sound effects |
+| `play.js` | Steering, drift scoring, rivals, cameras and race rules |
+| `index.html` and `ui.css` | Menus, controls and race display |
+
+Run `python3 build.py` from the project root after editing. It uses the Python standard library to regenerate `game.js` and the standalone `PinkShift.html`. Make changes in the source files above so the next build keeps them.
+
+## Credits
+
+- [Three.js r160](three.txt) · MIT License
+- [Orbitron](orbitron.txt) · SIL Open Font License
