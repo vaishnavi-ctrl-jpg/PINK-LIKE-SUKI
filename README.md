@@ -2,17 +2,17 @@
 
 ![Status · Playable](https://img.shields.io/badge/Status-Playable-ff69b4) ![Engine · Three.js](https://img.shields.io/badge/Engine-Three.js-8a2be2) ![Graphics · WebGL](https://img.shields.io/badge/Graphics-WebGL-00bfff) ![Genre · Arcade Racing](https://img.shields.io/badge/Genre-Arcade_Racing-ff1493) ![Platform · Browser](https://img.shields.io/badge/Platform-Browser-9370db) ![Language · JavaScript](https://img.shields.io/badge/Language-JavaScript-f7df1e) [![Three.js license · MIT](https://img.shields.io/badge/Three.js_License-MIT-ff69b4)](three.txt) [![Orbitron license · SIL OFL 1.1](https://img.shields.io/badge/Orbitron_License-SIL_OFL_1.1-9370db)](orbitron.txt)
 
-[![Download game](docs/badges/download.svg)](https://github.com/vaishnavi-ctrl-jpg/PINK-LIKE-SUKI/raw/refs/heads/main/PinkShift.html) [![Source ZIP](docs/badges/source.svg)](https://github.com/vaishnavi-ctrl-jpg/PINK-LIKE-SUKI/archive/refs/heads/main.zip) [![3 modes](docs/badges/modes.svg)](#get-on-the-grid) [![Keys + touch](docs/badges/controls.svg)](#driving) [![Three.js + WebGL](docs/badges/engine.svg)](#under-the-hood)
+[![Play now](docs/badges/play.svg)](https://vaishnavi-ctrl-jpg.github.io/PINK-LIKE-SUKI/) [![Source ZIP](docs/badges/source.svg)](https://github.com/vaishnavi-ctrl-jpg/PINK-LIKE-SUKI/archive/refs/heads/main.zip) [![3 modes](docs/badges/modes.svg)](#get-on-the-grid) [![Keys + touch](docs/badges/controls.svg)](#driving) [![Three.js + WebGL](docs/badges/engine.svg)](#under-the-hood)
 
 An arcade racing game for the browser. Drift through the neon streets of a fictional Tokyo, take the Bay Bridge, and bring it home under the cherry blossoms.
 
-![Drifting through the Rave Tunnel in Pink Shift](docs/gameplay.png)
+[![Play Pink Shift · Drifting through the Rave Tunnel](docs/gameplay.png)](https://vaishnavi-ctrl-jpg.github.io/PINK-LIKE-SUKI/)
 
 ## Get on the grid
 
-1. [Download the game as a single HTML file](https://github.com/vaishnavi-ctrl-jpg/PINK-LIKE-SUKI/raw/refs/heads/main/PinkShift.html). The file includes the art, music and code for offline play.
-2. Open your browser’s **Downloads** list or your device’s **Downloads** folder and select `PinkShift.html`. On a computer, double-click the file. If it opens as text, choose **Open with** and select a WebGL-enabled browser.
-3. Use the arrows above **Start** to choose your mode.
+**[Play Pink Shift in your browser](https://vaishnavi-ctrl-jpg.github.io/PINK-LIKE-SUKI/)** on a phone or computer with WebGL enabled. Use the arrows above **Start** to choose a mode. No installation required.
+
+**[Download for offline play](https://github.com/vaishnavi-ctrl-jpg/PINK-LIKE-SUKI/archive/refs/heads/gh-pages.zip)** if you want a local copy. Open your **Downloads** folder, extract the ZIP, then open `index.html` in your browser.
 
 To work with the source, [download the ZIP](https://github.com/vaishnavi-ctrl-jpg/PINK-LIKE-SUKI/archive/refs/heads/main.zip), extract it and open `index.html`.
 
