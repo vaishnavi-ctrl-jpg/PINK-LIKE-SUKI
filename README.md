@@ -2,6 +2,8 @@
 
 [![Download game](docs/badges/download.svg)](https://github.com/vaishnavi-ctrl-jpg/PINK-LIKE-SUKI/raw/refs/heads/main/PinkShift.html) [![Source ZIP](docs/badges/source.svg)](https://github.com/vaishnavi-ctrl-jpg/PINK-LIKE-SUKI/archive/refs/heads/main.zip) [![3 modes](docs/badges/modes.svg)](#get-on-the-grid) [![Keys + touch](docs/badges/controls.svg)](#driving) [![Three.js + WebGL](docs/badges/engine.svg)](#under-the-hood)
 
+[![GitHub stars](https://img.shields.io/github/stars/vaishnavi-ctrl-jpg/PINK-LIKE-SUKI?style=flat-square&logo=github&logoColor=ff75b5&label=Stars&labelColor=211329&color=ff94ca)](https://github.com/vaishnavi-ctrl-jpg/PINK-LIKE-SUKI/stargazers) [![GitHub forks](https://img.shields.io/github/forks/vaishnavi-ctrl-jpg/PINK-LIKE-SUKI?style=flat-square&logo=github&logoColor=ff98cc&label=Forks&labelColor=211329&color=ff98cc)](https://github.com/vaishnavi-ctrl-jpg/PINK-LIKE-SUKI/forks) [![GitHub open issues](https://img.shields.io/github/issues/vaishnavi-ctrl-jpg/PINK-LIKE-SUKI?style=flat-square&logo=github&logoColor=c298ff&label=Open%20issues&labelColor=211329&color=c298ff)](https://github.com/vaishnavi-ctrl-jpg/PINK-LIKE-SUKI/issues) [![GitHub last commit](https://img.shields.io/github/last-commit/vaishnavi-ctrl-jpg/PINK-LIKE-SUKI?style=flat-square&logo=github&logoColor=69dbf9&label=Last%20commit&labelColor=211329&color=69dbf9)](https://github.com/vaishnavi-ctrl-jpg/PINK-LIKE-SUKI/commits/main)
+
 An arcade racing game for the browser. Drift through the neon streets of a fictional Tokyo, take the Bay Bridge, and bring it home under the cherry blossoms.
 
 ![Drifting through the Rave Tunnel in Pink Shift](docs/gameplay.png)
