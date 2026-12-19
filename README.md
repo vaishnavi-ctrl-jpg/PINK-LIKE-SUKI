@@ -1,10 +1,8 @@
 # Pink Shift
 
-![Status · Playable](https://img.shields.io/badge/Status-Playable-ff69b4) ![Engine · Three.js](https://img.shields.io/badge/Engine-Three.js-8a2be2) ![Graphics · WebGL](https://img.shields.io/badge/Graphics-WebGL-00bfff) ![Genre · Arcade Racing](https://img.shields.io/badge/Genre-Arcade_Racing-ff1493) ![Platform · Browser](https://img.shields.io/badge/Platform-Browser-9370db) ![Language · JavaScript](https://img.shields.io/badge/Language-JavaScript-f7df1e)
+![Status · Playable](https://img.shields.io/badge/Status-Playable-ff69b4) ![Engine · Three.js](https://img.shields.io/badge/Engine-Three.js-8a2be2) ![Graphics · WebGL](https://img.shields.io/badge/Graphics-WebGL-00bfff) ![Genre · Arcade Racing](https://img.shields.io/badge/Genre-Arcade_Racing-ff1493) ![Platform · Browser](https://img.shields.io/badge/Platform-Browser-9370db) ![Language · JavaScript](https://img.shields.io/badge/Language-JavaScript-f7df1e) [![Three.js license · MIT](https://img.shields.io/badge/Three.js_License-MIT-ff69b4)](three.txt) [![Orbitron license · SIL OFL 1.1](https://img.shields.io/badge/Orbitron_License-SIL_OFL_1.1-9370db)](orbitron.txt)
 
 [![Download game](docs/badges/download.svg)](https://github.com/vaishnavi-ctrl-jpg/PINK-LIKE-SUKI/raw/refs/heads/main/PinkShift.html) [![Source ZIP](docs/badges/source.svg)](https://github.com/vaishnavi-ctrl-jpg/PINK-LIKE-SUKI/archive/refs/heads/main.zip) [![3 modes](docs/badges/modes.svg)](#get-on-the-grid) [![Keys + touch](docs/badges/controls.svg)](#driving) [![Three.js + WebGL](docs/badges/engine.svg)](#under-the-hood)
-
-[![Three.js license · MIT](https://img.shields.io/badge/Three.js_License-MIT-ff69b4)](three.txt) [![Orbitron license · SIL OFL 1.1](https://img.shields.io/badge/Orbitron_License-SIL_OFL_1.1-9370db)](orbitron.txt)
 
 An arcade racing game for the browser. Drift through the neon streets of a fictional Tokyo, take the Bay Bridge, and bring it home under the cherry blossoms.
 
