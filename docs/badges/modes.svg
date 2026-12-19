@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="119" height="32" viewBox="0 0 119 32" role="img" aria-label="3 modes">
+  <title>3 modes</title>
+  <defs>
+    <linearGradient id="panel" x2="0" y2="1">
+      <stop stop-color="#271930"/>
+      <stop offset="0.48" stop-color="#1e1228"/>
+      <stop offset="0.51" stop-color="#180d21"/>
+      <stop offset="1" stop-color="#110b1b"/>
+    </linearGradient>
+  </defs>
+  <path d="M8 1H117L111 31H2Z" fill="url(#panel)" stroke="#ff82c2" stroke-width="1.5" stroke-linejoin="round"/>
+  <g transform="translate(14 7) scale(.75)" color="#ff82c2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v18"/><path fill="currentColor" stroke="none" d="M5 3h16v12H5zm0 0v4h4V3zm8 0v4h4V3zM9 7v4h4V7zm8 0v4h4V7zM5 11v4h4v-4zm8 0v4h4v-4z" fill-rule="evenodd"/></g>
+  <text x="69" text-anchor="middle" y="20.5" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="bold" font-style="italic" letter-spacing=".55" fill="#fff4fc">3 MODES</text>
+  <path d="M108 5l-4 22" stroke="#ff82c2" stroke-width="2" opacity=".65"/>
+</svg>

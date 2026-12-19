@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="187" height="32" viewBox="0 0 187 32" role="img" aria-label="Three.js + WebGL">
+  <title>Three.js + WebGL</title>
+  <defs>
+    <linearGradient id="panel" x2="0" y2="1">
+      <stop stop-color="#271930"/>
+      <stop offset="0.48" stop-color="#1e1228"/>
+      <stop offset="0.51" stop-color="#180d21"/>
+      <stop offset="1" stop-color="#110b1b"/>
+    </linearGradient>
+  </defs>
+  <path d="M8 1H185L179 31H2Z" fill="url(#panel)" stroke="#6cdefc" stroke-width="1.5" stroke-linejoin="round"/>
+  <g transform="translate(14 7) scale(.75)" color="#6cdefc" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 1 9.5 5.5v11L12 23l-9.5-5.5v-11ZM3 7l9 5 9-5m-9 5v11"/></g>
+  <text x="103" text-anchor="middle" y="20.5" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="bold" font-style="italic" letter-spacing=".55" fill="#fff4fc">THREE.JS + WEBGL</text>
+  <path d="M176 5l-4 22" stroke="#6cdefc" stroke-width="2" opacity=".65"/>
+</svg>
